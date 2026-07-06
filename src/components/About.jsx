@@ -35,7 +35,7 @@ export default function About() {
 
             <div className="grid grid-cols-2 gap-4">
               {[
-                { label: 'Email', value: personal.email, short: 'rajnailwal2080@...' },
+                { label: 'Email', value: personal.email, short: 'rameshnailwal27@...' },
                 { label: 'Location', value: personal.location, short: 'Rohtak, Haryana' },
                 { label: 'Phone', value: personal.phone, short: personal.phone },
                 { label: 'Status', value: 'Open to Work', short: '🟢 Open to Work' },

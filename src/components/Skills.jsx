@@ -3,9 +3,13 @@ import { useScrollVisible } from '../hooks/useScrollVisible';
 
 const techIcons = {
   ReactJS: '⚛️', JavaScript: '🟨', 'JavaScript ES6+': '🟨', HTML5: '🟧', CSS3: '🔵',
-  'Tailwind CSS': '🎨', 'REST APIs': '🔗', 'RESTful APIs': '🔗', Git: '📦', GitHub: '🐙',
-  Zustand: '🐻', 'React Query': '🔄', 'React Native': '📱', 'Async Fetching': '⚡',
-  PWAs: '📲', 'Responsive Design': '📐', 'Performance Optimization': '🚀', Debugging: '🔍',
+  'Tailwind CSS': '🎨', Bootstrap: '🅱️', 'REST APIs': '🔗', 'RESTful APIs': '🔗', 'REST API': '🔗',
+  Git: '📦', GitHub: '🐙', Zustand: '🐻', 'React Query': '🔄', 'React Native': '📱',
+  Axios: '📡', 'Fetch API': '📥', 'Async/Await': '⏳', 'Async Fetching': '⚡', JSON: '🧾',
+  PWAs: '📲', PWA: '📲', 'Responsive Design': '📐', 'Cross-Browser Compatibility': '🌐',
+  Figma: '🎯', 'VS Code': '💻', Postman: '📮', 'Chrome DevTools': '🛠️', Vercel: '▲', npm: '📦',
+  'Code Splitting': '✂️', 'Lazy Loading': '🦥', 'Component Reusability': '🧩',
+  'Agile/Scrum': '🏃', 'Code Reviews': '👀', 'Performance Optimization': '🚀', Debugging: '🔍',
 };
 
 export default function Skills() {
@@ -63,7 +67,7 @@ export default function Skills() {
           <div className="mt-12 glass rounded-2xl p-8 border border-white/5">
             <p className="text-center text-gray-400 text-sm mb-6 uppercase tracking-wider">All Technologies</p>
             <div className="flex flex-wrap justify-center gap-3">
-              {['ReactJS', 'JavaScript ES6+', 'TypeScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Zustand', 'React Query', 'REST APIs', 'Git', 'GitHub', 'PWAs', 'Vite', 'npm', 'Responsive Design', 'Cross-browser Compatibility'].map((tech, i) => (
+              {['ReactJS', 'JavaScript ES6+', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'Zustand', 'React Query', 'Axios', 'Fetch API', 'REST APIs', 'Git', 'GitHub', 'Figma', 'Postman', 'PWAs', 'Vercel', 'npm', 'Responsive Design', 'Cross-Browser Compatibility'].map((tech, i) => (
                 <span
                   key={tech}
                   className="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 hover:scale-110 cursor-default"

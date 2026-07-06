@@ -5,8 +5,17 @@ import { useScrollVisible } from '../hooks/useScrollVisible';
 const gradients = [
   'from-purple-600/20 to-cyan-600/20',
   'from-cyan-600/20 to-pink-600/20',
+  'from-pink-600/20 to-orange-600/20',
+  'from-emerald-600/20 to-cyan-600/20',
+  'from-indigo-600/20 to-purple-600/20',
 ];
-const borderColors = ['border-purple-500/30', 'border-cyan-500/30'];
+const borderColors = [
+  'border-purple-500/30',
+  'border-cyan-500/30',
+  'border-pink-500/30',
+  'border-emerald-500/30',
+  'border-indigo-500/30',
+];
 
 export default function Projects() {
   const { ref, isVisible } = useScrollVisible(0.1);
@@ -27,11 +36,11 @@ export default function Projects() {
             {projects.map((proj, i) => (
               <div
                 key={i}
-                className={`glass rounded-2xl p-6 border ${borderColors[i]} hover:scale-[1.02] transition-all duration-300 group relative overflow-hidden`}
+                className={`glass rounded-2xl p-6 border ${borderColors[i % borderColors.length]} hover:scale-[1.02] transition-all duration-300 group relative overflow-hidden`}
                 style={{ transitionDelay: `${i * 150}ms` }}
               >
                 {/* Background gradient */}
-                <div className={`absolute inset-0 bg-linear-to-br ${gradients[i]} opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl`} />
+                <div className={`absolute inset-0 bg-linear-to-br ${gradients[i % gradients.length]} opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl`} />
 
                 <div className="relative z-10">
                   <div className="flex items-start justify-between mb-4">

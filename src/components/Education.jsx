@@ -1,5 +1,5 @@
-import { GraduationCap, MapPin, Calendar } from 'lucide-react';
-import { education } from '../data/resumeData';
+import { GraduationCap, MapPin, Calendar, Award } from 'lucide-react';
+import { education, certifications } from '../data/resumeData';
 import { useScrollVisible } from '../hooks/useScrollVisible';
 
 export default function Education() {
@@ -38,6 +38,35 @@ export default function Education() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Certifications */}
+        <div className="max-w-3xl mx-auto mt-16">
+          <h3 className="text-center text-cyan-400 font-medium mb-8 tracking-widest uppercase text-sm">
+            Certifications
+          </h3>
+          <div className="grid sm:grid-cols-2 gap-6">
+            {certifications.map((cert, i) => (
+              <div
+                key={cert.name}
+                className={`glass rounded-2xl p-6 border border-white/5 hover:border-purple-500/30 transition-all duration-500 group ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+                style={{ transitionDelay: `${(education.length + i) * 150}ms` }}
+              >
+                <div className="flex items-start gap-4">
+                  <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-purple-600 to-cyan-500 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                    <Award size={20} className="text-white" />
+                  </div>
+                  <div className="flex-1">
+                    <h4 className="text-white font-semibold leading-snug mb-1">{cert.name}</h4>
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gray-400">
+                      <span className="text-purple-400 font-medium">{cert.issuer}</span>
+                      <span className="flex items-center gap-1"><Calendar size={12} />{cert.date}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
