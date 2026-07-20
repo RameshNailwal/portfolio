@@ -1,9 +1,9 @@
 export const personal = {
   name: 'Ramesh Nailwal',
-  title: 'Frontend Developer',
+  title: 'Frontend Developer — React.js',
   tagline: 'Building Responsive & Scalable Web Experiences',
   summary:
-    'Frontend Developer with 2+ years building and maintaining production React.js applications at HertzAI — delivering user-facing modules for HertzAI and HevolveAI that serve live customer traffic. Skilled in ReactJS, JavaScript (ES6+), Tailwind CSS, Zustand, React Query, Axios, and REST APIs, with a strong focus on reusable components, performance, and clean, maintainable code.',
+    'Frontend Developer with 4+ years building and maintaining production React.js applications at HertzAI — delivering user-facing modules for the HertzAI and HevolveAI platforms that serve live customer traffic. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times by 35% on production modules.',
   email: 'rameshnailwal27@gmail.com',
   phone: '+91-9896732080',
   location: 'Rohtak, Haryana, India',
@@ -14,10 +14,41 @@ export const personal = {
 };
 
 export const skills = [
-  { category: 'Frontend', items: ['ReactJS', 'JavaScript ES6+', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'PWAs', 'Responsive Design'], level: 92 },
-  { category: 'State & API', items: ['Zustand', 'React Query', 'Axios', 'Fetch API', 'REST APIs', 'Async/Await', 'JSON'], level: 88 },
-  { category: 'Tools', items: ['Git', 'GitHub', 'Figma', 'VS Code', 'Postman', 'Chrome DevTools', 'Vercel', 'npm'], level: 87 },
-  { category: 'Practices', items: ['Component Reusability', 'Code Splitting', 'Lazy Loading', 'Cross-Browser Compatibility', 'Agile/Scrum', 'Code Reviews'], level: 86 },
+  {
+    category: 'Core Frontend',
+    items: ['ReactJS', 'JavaScript ES6+', 'HTML5', 'CSS3', 'Responsive Design', 'Cross-Browser Compatibility', 'PWA', 'Web Accessibility'],
+    level: 92,
+  },
+  {
+    category: 'React Ecosystem',
+    items: ['React Hooks', 'Custom Hooks', 'Context API', 'React Router', 'Error Boundaries', 'Component Composition', 'Controlled Forms'],
+    level: 90,
+  },
+  {
+    category: 'State Management',
+    items: ['Zustand', 'React Query', 'Context API', 'Server vs. Client State'],
+    level: 88,
+  },
+  {
+    category: 'Async & APIs',
+    items: ['Promises', 'Async/Await', 'Fetch API', 'Axios', 'REST APIs', 'JSON', 'AbortController', 'Debouncing & Throttling', 'Caching & Invalidation'],
+    level: 89,
+  },
+  {
+    category: 'Performance',
+    items: ['Code Splitting', 'Lazy Loading', 'React.lazy & Suspense', 'Memoization', 'Bundle Optimization', 'Re-render Reduction', 'DevTools Profiling'],
+    level: 87,
+  },
+  {
+    category: 'Styling & UI',
+    items: ['Tailwind CSS', 'Bootstrap', 'Flexbox', 'CSS Grid', 'Design Systems', 'Component Reusability', 'Figma-to-Code'],
+    level: 90,
+  },
+  {
+    category: 'Tools & Practices',
+    items: ['Git', 'GitHub', 'Vite', 'npm', 'VS Code', 'Postman', 'Chrome DevTools', 'Vercel', 'Agile/Scrum', 'Code Reviews'],
+    level: 88,
+  },
 ];
 
 export const experience = [
@@ -25,25 +56,23 @@ export const experience = [
     role: 'Frontend Developer',
     company: 'HertzAI',
     location: 'Chennai, Tamil Nadu (Remote)',
-    period: 'Oct 2024 – Present',
+    period: 'Nov 2022 – Present',
     current: true,
     bullets: [
-      'Develop and maintain production ReactJS applications for HertzAI and HevolveAI, delivering user-facing modules that serve live customer traffic',
-      'Built reusable UI component libraries with Zustand and React Query state management; integrated REST APIs via Axios and Fetch API, improving code maintainability by 40%',
-      'Optimized performance through code splitting and lazy loading, reducing page load times by 35% while ensuring responsive, cross-browser compatibility',
-      'Translated Figma designs into pixel-accurate, accessible interfaces in close collaboration with designers and product stakeholders',
-      'Participated in Agile sprints, peer code reviews, and Git/GitHub version-control workflows to ship reliable, well-tested releases',
+      'Develop and maintain production ReactJS applications for the HertzAI and HevolveAI platforms, delivering user-facing modules that serve live customer traffic',
+      'Translate Figma designs into pixel-accurate, accessible interfaces in close collaboration with designers and product stakeholders',
+      'Participate in Agile sprints, peer code reviews, and Git/GitHub version-control workflows to ship reliable, well-tested releases',
     ],
   },
   {
     role: 'Frontend Developer Intern',
     company: 'HertzAI',
     location: 'Chennai, Tamil Nadu (Remote)',
-    period: 'Mar 2024 – Oct 2024',
+    period: 'Jun 2022 – Nov 2022',
     current: false,
     bullets: [
-      'Delivered production-level features for AI-based platforms, contributing directly to live releases during the internship',
-      'Built responsive UI components in ReactJS, HTML5, CSS3, Bootstrap, and JavaScript; debugged and tested for quality and performance',
+      'Contributed to the same HertzAI and HevolveAI platforms, delivering production-level features directly to live releases during the internship',
+      'Built responsive UI components in ReactJS, HTML5, CSS3, Bootstrap, and JavaScript; debugged and tested for quality and performance using Chrome DevTools',
       'Collaborated with senior developers to learn scalable component patterns and adopt team coding standards',
     ],
   },
@@ -51,27 +80,27 @@ export const experience = [
 
 export const projects = [
   {
-    title: 'HevolveAI Platform',
-    tech: ['ReactJS', 'Tailwind CSS', 'REST API', 'PWA'],
+    title: 'HevolveAI — AI Learning Platform',
+    tech: ['ReactJS', 'Tailwind CSS', 'React Query', 'REST API', 'PWA'],
     type: 'Company Project',
     url: 'https://hevolveai.com',
     bullets: [
-      'Live AI-based SaaS platform built with reusable, design-system-aligned components',
-      'Rendered dynamic content from REST APIs with efficient data fetching',
-      'Added Progressive Web App (PWA) support for an enhanced mobile experience',
-      'Improved page-load performance by 35% through optimization and lazy loading',
+      'Built and maintained user-facing modules of a live AI-based SaaS platform serving real customer traffic, owning features end-to-end from Figma handoff through production release',
+      'Reduced page load times by 35% via route-level code splitting with React.lazy & Suspense, lazy loading, and optimized React Query caching and invalidation',
+      'Implemented PWA support for installability and offline-tolerant asset caching, improving repeat-visit performance',
+      'Consumed REST APIs with Axios and async/await, handling loading, error, and empty states consistently across data-driven views',
     ],
   },
   {
     title: 'HertzAI Chat Platform',
-    tech: ['ReactJS', 'React Query', 'Axios', 'Tailwind CSS'],
+    tech: ['ReactJS', 'React Query', 'Zustand', 'Axios', 'Tailwind CSS'],
     type: 'Company Project',
     url: 'https://hevolvechat.hertzai.com',
     bullets: [
-      'Real-time AI chat application with modular, reusable UI components',
-      'Implemented efficient API caching and synchronization using React Query',
-      'Integrated backend services via Axios for smooth real-time interactions',
-      'Ensured full responsive and cross-browser compatibility across devices',
+      'Developed a real-time AI chat application with a modular, reusable UI, managing server state via React Query and client/UI state via Zustand',
+      'Engineered efficient API caching, background refetching, and cache invalidation to minimize redundant network calls and keep conversations responsive',
+      'Handled asynchronous request lifecycles with Promises and async/await, structured error handling, and request cancellation to prevent race conditions',
+      'Delivered full responsive and cross-browser support across mobile, tablet, and desktop breakpoints',
     ],
   },
   {
@@ -80,9 +109,9 @@ export const projects = [
     type: 'Full-Stack (MERN)',
     url: 'https://github.com/rameshnailwal',
     bullets: [
-      'Full-stack MERN application with complete CRUD operations',
-      'Built a RESTful API backend with Express.js and MongoDB persistence',
-      'Structured a clean, modular codebase for easy maintenance and scaling',
+      'Built a full-stack MERN application with complete CRUD operations backed by a RESTful Express API and MongoDB persistence',
+      'Structured the React frontend around reusable components and async/await API calls with loading and error handling',
+      'Maintained a clean, modular codebase for easy maintenance and scaling',
     ],
   },
   {
@@ -91,8 +120,8 @@ export const projects = [
     type: 'Personal Project',
     url: 'https://github.com/rameshnailwal',
     bullets: [
-      'Real-time weather app with dynamic city search functionality',
-      'Integrated a third-party weather REST API via Axios and Fetch',
+      'Developed a real-time weather application with dynamic city search and third-party REST API integration via Axios and the Fetch API',
+      'Managed asynchronous request states with Promises and async/await',
       'Delivered a responsive UI optimized for mobile and desktop',
     ],
   },
@@ -102,9 +131,9 @@ export const projects = [
     type: 'Personal Project',
     url: 'https://portfolio-fawn-xi-74.vercel.app',
     bullets: [
-      'Personal portfolio with Home, About, Skills, Experience, Projects, Education, and Contact sections',
-      'Crafted an animated, fully responsive interface with Tailwind CSS',
-      'Deployed and continuously delivered on Vercel',
+      'Built and deployed a personal portfolio with Home, About, Skills, Experience, Projects, Education, and Contact sections',
+      'Crafted a responsive, component-driven layout with Tailwind CSS',
+      'Hosted and continuously delivered on Vercel',
     ],
   },
 ];
@@ -114,7 +143,7 @@ export const education = [
     degree: 'B.Tech — Computer Science & Engineering',
     institution: 'Matu Ram Institute of Engineering & Management',
     location: 'Rohtak, Haryana, India',
-    period: '2019 – 2023',
+    period: '2019 – 2022',
   },
   {
     degree: 'Diploma — Computer Science & Engineering',
@@ -135,7 +164,7 @@ export const languages = [
 ];
 
 export const stats = [
-  { label: 'Years Experience', value: '2+' },
+  { label: 'Years Experience', value: '4+' },
   { label: 'Projects Delivered', value: '5+' },
   { label: 'Performance Gain', value: '35%' },
   { label: 'Code Maintainability', value: '+40%' },

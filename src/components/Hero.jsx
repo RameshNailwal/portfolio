@@ -140,7 +140,7 @@ export default function Hero() {
             {/* Floating badges */}
             <div className="absolute -bottom-4 -left-6 glass px-4 py-2 rounded-xl border border-purple-500/30 animate-float">
               <p className="text-xs text-gray-400">Experience</p>
-              <p className="text-xl font-bold gradient-text">2+ Years</p>
+              <p className="text-xl font-bold gradient-text">4+ Years</p>
             </div>
             <div className="absolute -top-4 -right-6 glass px-4 py-2 rounded-xl border border-cyan-500/30 animate-float" style={{ animationDelay: '1s' }}>
               <p className="text-xs text-gray-400">Projects</p>
