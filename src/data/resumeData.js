@@ -105,7 +105,7 @@ export const projects = [
     url: 'https://hevolveai.com',
     bullets: [
       'Built and maintained user-facing modules of a live AI-based SaaS platform serving real customer traffic, owning features end-to-end from Figma handoff through production release',
-      'Reduced page load times by 35% via route-level code splitting with React.lazy & Suspense, lazy loading, and optimized React Query caching and invalidation',
+      'Reduced page load times via route-level code splitting with React.lazy & Suspense, lazy loading, and optimized React Query caching and invalidation',
       'Implemented PWA support for installability and offline-tolerant asset caching, improving repeat-visit performance',
       'Consumed REST APIs with Axios and async/await, handling loading, error, and empty states consistently across data-driven views',
     ],
@@ -185,6 +185,6 @@ export const languages = [
 export const stats = [
   { label: 'Years Experience', value: '4+' },
   { label: 'Projects Delivered', value: '5+' },
-  { label: 'Performance Gain', value: '35%' },
+  { label: 'Years of React Native', value: '2' },
   { label: 'App Downloads on Google Play', value: '1K+' },
 ];
