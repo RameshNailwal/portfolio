@@ -16,7 +16,7 @@ export const personal = {
 export const skills = [
   {
     category: 'Mobile (React Native)',
-    items: ['React Native', 'Android', 'React Navigation', 'Push Notifications (FCM)', 'Deep Linking', 'AsyncStorage', 'NetInfo', 'FlatList Optimization', 'Hermes', 'i18next'],
+    items: ['React Native', 'Android', 'React Navigation', 'Deep Linking', 'AsyncStorage', 'NetInfo', 'FlatList Optimization', 'Hermes', 'i18next'],
     level: 85,
   },
   {
@@ -87,14 +87,14 @@ export const experience = [
 export const projects = [
   {
     title: 'HevolveAI — Mobile App (Nunba)',
-    tech: ['React Native', 'JavaScript', 'Zustand', 'React Navigation', 'Axios', 'Firebase', 'Jest'],
+    tech: ['React Native', 'JavaScript', 'Zustand', 'React Navigation', 'Axios', 'Jest'],
     type: 'Company Project · Mobile Front End',
     url: 'https://play.google.com/store/apps/details?id=com.hertzai.hevolve',
     bullets: [
       'Built the React Native front end of an Android app with AI tutors, teacher avatars, and AI video chat; live on Google Play as Nunba with 1K+ downloads and a 4.4-star rating',
       'Structured app flows with React Navigation and reusable, responsive screens, managing state with Zustand and AsyncStorage',
       'Integrated REST APIs with Axios, with loading, error, and offline handling using NetInfo',
-      'Implemented push notifications with Firebase Cloud Messaging and deep linking for OAuth sign-in redirects',
+      'Implemented deep linking for OAuth sign-in redirects',
       'Tuned FlatList and screen performance on Hermes, wrote Jest tests, and localized the app for 10+ Indian languages with i18next',
     ],
   },
