@@ -3,7 +3,7 @@ export const personal = {
   title: 'React Native & Frontend Developer',
   tagline: 'Building Responsive Mobile & Web Experiences',
   summary:
-    'React Native & Frontend Developer with 4+ years of React.js and 2 years of React Native at HertzAI — building the front end of the HevolveAI web platform and its Android app, live on Google Play as Nunba. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times by 35% on production modules.',
+    'React Native & Frontend Developer with 4+ years of React.js and 2 years of React Native at HertzAI — working in a team on front-end features for the HevolveAI web platform and its Android app, live on Google Play as Nunba. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times by 35% on production modules.',
   email: 'rameshnailwal27@gmail.com',
   phone: '+91-9896732080',
   location: 'Rohtak, Haryana, India',
@@ -65,7 +65,7 @@ export const experience = [
     current: true,
     bullets: [
       'Develop and maintain production ReactJS applications for the HertzAI and HevolveAI platforms, delivering user-facing modules that serve live customer traffic',
-      'Build the front end of the HevolveAI Android app in React Native — screens, navigation, state management, and API integration — live on Google Play as Nunba',
+      'Develop front-end features of the HevolveAI Android app in React Native as part of a team — screens, navigation, state management, and API integration — live on Google Play as Nunba',
       'Translate Figma designs into pixel-accurate, accessible web and mobile interfaces in close collaboration with designers and product stakeholders',
       'Participate in Agile sprints, peer code reviews, and Git/GitHub version-control workflows to ship reliable, well-tested releases',
     ],
@@ -91,7 +91,7 @@ export const projects = [
     type: 'Company Project · Mobile Front End',
     url: 'https://play.google.com/store/apps/details?id=com.hertzai.hevolve',
     bullets: [
-      'Built the React Native front end of an Android app with AI tutors, teacher avatars, and AI video chat; live on Google Play as Nunba with 1K+ downloads and a 4.4-star rating',
+      'As part of a team, developed React Native front-end features of an Android app with AI tutors, teacher avatars, and AI video chat; live on Google Play as Nunba with 1K+ downloads and a 4.4-star rating',
       'Structured app flows with React Navigation and reusable, responsive screens, managing state with Zustand and AsyncStorage',
       'Integrated REST APIs with Axios, with loading and error handling',
       'Implemented deep linking for OAuth sign-in redirects',
