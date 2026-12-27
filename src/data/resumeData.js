@@ -1,9 +1,9 @@
 export const personal = {
   name: 'Ramesh Nailwal',
-  title: 'Frontend Developer — React.js',
-  tagline: 'Building Responsive & Scalable Web Experiences',
+  title: 'React Native & Frontend Developer',
+  tagline: 'Building Responsive Mobile & Web Experiences',
   summary:
-    'Frontend Developer with 4+ years building and maintaining production React.js applications at HertzAI — delivering user-facing modules for the HertzAI and HevolveAI platforms that serve live customer traffic. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times by 35% on production modules.',
+    'React Native & Frontend Developer with 4+ years of React.js and 2 years of React Native at HertzAI — building the front end of the HevolveAI web platform and its Android app, live on Google Play as Nunba. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times by 35% on production modules.',
   email: 'rameshnailwal27@gmail.com',
   phone: '+91-9896732080',
   location: 'Rohtak, Haryana, India',
@@ -14,6 +14,11 @@ export const personal = {
 };
 
 export const skills = [
+  {
+    category: 'Mobile (React Native)',
+    items: ['React Native', 'Android', 'React Navigation', 'Push Notifications (FCM)', 'Deep Linking', 'AsyncStorage', 'NetInfo', 'FlatList Optimization', 'Hermes', 'i18next'],
+    level: 85,
+  },
   {
     category: 'Core Frontend',
     items: ['ReactJS', 'JavaScript ES6+', 'HTML5', 'CSS3', 'Responsive Design', 'Cross-Browser Compatibility', 'PWA', 'Web Accessibility'],
@@ -53,14 +58,15 @@ export const skills = [
 
 export const experience = [
   {
-    role: 'Frontend Developer',
+    role: 'React Native & Frontend Developer',
     company: 'HertzAI',
     location: 'Chennai, Tamil Nadu (Remote)',
     period: 'Nov 2022 – Present',
     current: true,
     bullets: [
       'Develop and maintain production ReactJS applications for the HertzAI and HevolveAI platforms, delivering user-facing modules that serve live customer traffic',
-      'Translate Figma designs into pixel-accurate, accessible interfaces in close collaboration with designers and product stakeholders',
+      'Build the front end of the HevolveAI Android app in React Native — screens, navigation, state management, and API integration — live on Google Play as Nunba',
+      'Translate Figma designs into pixel-accurate, accessible web and mobile interfaces in close collaboration with designers and product stakeholders',
       'Participate in Agile sprints, peer code reviews, and Git/GitHub version-control workflows to ship reliable, well-tested releases',
     ],
   },
@@ -79,6 +85,19 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: 'HevolveAI — Mobile App (Nunba)',
+    tech: ['React Native', 'JavaScript', 'Zustand', 'React Navigation', 'Axios', 'Firebase', 'Jest'],
+    type: 'Company Project · Mobile Front End',
+    url: 'https://play.google.com/store/apps/details?id=com.hertzai.hevolve',
+    bullets: [
+      'Built the React Native front end of an Android app with AI tutors, teacher avatars, and AI video chat; live on Google Play as Nunba with 1K+ downloads and a 4.4-star rating',
+      'Structured app flows with React Navigation and reusable, responsive screens, managing state with Zustand and AsyncStorage',
+      'Integrated REST APIs with Axios, with loading, error, and offline handling using NetInfo',
+      'Implemented push notifications with Firebase Cloud Messaging and deep linking for OAuth sign-in redirects',
+      'Tuned FlatList and screen performance on Hermes, wrote Jest tests, and localized the app for 10+ Indian languages with i18next',
+    ],
+  },
   {
     title: 'HevolveAI — AI Learning Platform',
     tech: ['ReactJS', 'Tailwind CSS', 'React Query', 'REST API', 'PWA'],
@@ -146,8 +165,8 @@ export const education = [
     period: '2019 – 2022',
   },
   {
-    degree: 'Diploma — Computer Science & Engineering',
-    institution: 'Chhotu Ram Polytechnic',
+    degree: 'Diploma — Computer Engineering',
+    institution: 'Chhottu Ram Polytechnic',
     location: 'Rohtak, Haryana, India',
     period: '2016 – 2019',
   },
@@ -167,5 +186,5 @@ export const stats = [
   { label: 'Years Experience', value: '4+' },
   { label: 'Projects Delivered', value: '5+' },
   { label: 'Performance Gain', value: '35%' },
-  { label: 'Code Maintainability', value: '+40%' },
+  { label: 'App Downloads on Google Play', value: '1K+' },
 ];

@@ -3,7 +3,7 @@ import { Download, Mail, MapPin, Phone, ArrowDown } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { personal } from '../data/resumeData';
 
-const roles = ['Frontend Developer', 'ReactJS Specialist', 'UI Craftsman', 'Performance Engineer'];
+const roles = ['React Native Developer', 'Frontend Developer', 'ReactJS Specialist', 'UI Craftsman', 'Performance Engineer'];
 
 const particles = Array.from({ length: 20 }, (_, i) => ({
   id: i,

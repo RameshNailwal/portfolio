@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Code2 } from 'lucide-react';
 
-const links = ['Home', 'About', 'Skills', 'Experience', 'Projects', 'Education', 'Posts', 'Contact'];
+const links = ['Home', 'About', 'Skills', 'Experience', 'Projects', 'Education', 'Contact'];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

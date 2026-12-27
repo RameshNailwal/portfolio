@@ -24,7 +24,7 @@ export default function Footer() {
               </div>
             </button>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm mb-5">
-              Frontend developer shipping fast, reliable React interfaces for live AI products.
+              React Native and frontend developer shipping fast, reliable mobile and web interfaces for live AI products.
               Currently open to remote and hybrid roles.
             </p>
             <div className="flex items-center gap-3">
