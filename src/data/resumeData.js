@@ -3,7 +3,7 @@ export const personal = {
   title: 'React Native & Frontend Developer',
   tagline: 'Building Responsive Mobile & Web Experiences',
   summary:
-    'React Native & Frontend Developer with 4+ years of React.js and 2 years of React Native at HertzAI — working in a team on front-end features for the HevolveAI web platform and its Android app, live on Google Play as Nunba. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times by 35% on production modules.',
+    'React Native & Frontend Developer with 4+ years of React.js and 2 years of React Native at HertzAI — working in a team on front-end features for the HevolveAI web platform and its Android app, live on Google Play as Nunba. Specialized in component-driven architecture with React Hooks and reusable UI, modern state management (Zustand, React Query), and async data flows built on Promises, async/await, Axios, and REST APIs. Strong focus on frontend performance — code splitting, React.lazy & Suspense, lazy loading, and memoization — having reduced page load times on production modules.',
   email: 'rameshnailwal27@gmail.com',
   phone: '+91-9896732080',
   location: 'Rohtak, Haryana, India',
